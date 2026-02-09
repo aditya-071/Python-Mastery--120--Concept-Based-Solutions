@@ -1,0 +1,8 @@
+text = input("Enter a string: ")
+print("For alphanumeric", text.isalnum())
+print("For alphabetic", text.isalpha())
+print("for only digits", text.isdigit())
+print("for lowercase", text.islower())
+print("For uppercase", text.isupper())
+print("For only spaces", text.isspace())
+print("For title cased", text.istitle())
